@@ -61,9 +61,5 @@ Expected results: 15 tables and 1,034 payment records. The original project also
 
 This repository is intended for educational use. In the public SQL copy, names, phone numbers, email addresses, gym addresses, and dates of birth have been replaced with demonstration values; names in the JSON snapshot were also replaced. The schema, record counts, relationships and payment amounts were retained. The public copy is not an exact backup of the original database. The SQL files have been inspected statically; this public copy has not been restored on a live server as part of its preparation.
 
-## Authors
-
-- Abildin Daulet
-- Bekzhan Bexeiit
 
 Almaty, 2026
